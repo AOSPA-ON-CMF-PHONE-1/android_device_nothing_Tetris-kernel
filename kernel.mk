@@ -5,6 +5,9 @@
 #
 
 # system_dlkm modules
+PRODUCT_COPY_FILES += \
+    device/nothing/Tetris-kernel/Image:kernel
+
 DLKM_MODULES_ORIG := $(LOCAL_PATH)/system_dlkm
 DLKM_MODULES_DEST := $(TARGET_COPY_OUT_SYSTEM_DLKM)/lib/modules
 
